@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#header {
+  width: 100%;
+  height: 10vh;
+  background-color: rgb(96, 96, 153, 0.5);
+  text-align: center;
+  padding-top: 10px;
+}
+#header {
+  position: relative;
+}
+
+#themeToggle {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: white;
+}
+.main {
+  background-color: rgb(107, 102, 102);
+  width: 100%;
+  min-height: calc(100vh - 16vh); /* header + footer space */
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#addTask {
+  background-color: white;
+  width: 320px;
+  min-height: 350px;
+  border-radius: 10px;
+  box-shadow: inset 5px -5px 10px 5px rgba(44, 43, 43, 0.3);
+  padding: 15px;
+}
+#form {
+  /* background-color: rebeccapurple; */
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+#form input,
+form select {
+  width: 100%;
+  height: 30px;
+  border: 2px solid rgb(171, 171, 171);
+  border-radius: 2px;
+}
+
+#form textarea {
+  width: 100%;
+  height: 100%;
+  border: 2px solid rgb(171, 171, 171);
+  border-radius: 2px;
+}
+.addBtn {
+  width: 100%;
+  height: 28px;
+  border-radius: 2px;
+  background-color: rgb(99, 99, 168);
+}
+#showTask {
+  width: 600px;
+  max-width: 100%;
+}
+#showTaskHead {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+#showTaskHead * {
+  padding: 0px 20px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+}
+.task {
+  background-color: white;
+  border-radius: 4px;
+  margin-top: 10px;
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 10px;
+}
+.taskmul {
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+  height: fit-content;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.taskmul:hover {
+  transform: scale(1.03);
+}
+.taskmul button {
+  margin-top: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: rgb(99, 99, 168);
+  color: white;
+}
+#search {
+  width: 65%;
+  height: 30px;
+  padding: 0px;
+  background-color: white;
+  display: flex;
+  border-radius: 4px;
+}
+#search input {
+  width: 90%;
+  height: 100%;
+  background-color: transparent;
+  border: 0px solid transparent;
+}
+#search button {
+  background-color: transparent;
+  border: 2px solid transparent;
+}
+#search button:hover {
+  background-color: rgb(99, 99, 168);
+  cursor: pointer;
+}
+#footer {
+  width: 100vw;
+  height: 6vh;
+  text-align: center;
+  padding-top: 10px;
+  background-color: aliceblue;
+}
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark #addTask {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark #header {
+  background-color: #1e1e1e;
+}
+
+body.dark .taskmul {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+body.dark #search {
+  background-color: #2a2a2a;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+}
+@media (max-width: 1200px) {
+  .main {
+    width: 100%;
+    min-height: 84vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  #addTask {
+    width: 70%;
+    height: auto;
+    min-height: 300px;
+  }
+
+  #showTask {
+    width: 90%;
+  }
+
+  #form textarea {
+    height: 120px;
+  }
+}
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #addTask {
+    width: 90%;
+  }
+
+  #showTask {
+    width: 90%;
+  }
+
+  #search {
+    width: 100%;
+  }
+}

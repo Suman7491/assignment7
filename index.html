@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task ManageMent</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <h1>
+        <i class="fa-regular fa-circle-check"></i>
+        Task Management Web Application
+      </h1>
+
+      <button id="themeToggle">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </header>
+    <main class="main">
+      <aside id="addTask">
+        <h2>Add New Task</h2>
+        <form method="get" id="form">
+          <div>
+            <label for="taskTitle">Task Title</label>
+            <div><input type="text" id="taskTitle" name="taskTitle" /></div>
+          </div>
+          <div>
+            <label for="description">Description:</label>
+            <textarea
+              id="description"
+              name="description"
+              rows="5"
+              cols="40"
+            ></textarea>
+          </div>
+          <div>
+            <label for="dueDate">Due Date:</label>
+            <div>
+              <input type="datetime-local" name="date" id="dueDate" />
+            </div>
+          </div>
+          <div>
+            <label for="priority">Priority:</label>
+            <div>
+              <select name="priority">
+                <option value="low">low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+          </div>
+          <button class="addBtn">Add Task</button>
+        </form>
+      </aside>
+      <aside id="showTask">
+        <div id="showTaskHead">
+          <div id="search">
+            <input
+              type="search"
+              name="search"
+              placeholder="Search tasks by title"
+            />
+            <button><i class="fa-brands fa-searchengin"></i></button>
+          </div>
+          <button id="all">All</button>
+          <button id="complete">Complete</button>
+          <button id="pending">Pending</button>
+        </div>
+        <div class="task"></div>
+      </aside>
+    </main>
+    <footer id="footer">
+      <h3>
+        <i class="fa-regular fa-copyright"></i> 2026 Task Manager Project. All
+        Right Reserved
+      </h3>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
